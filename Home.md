@@ -4,8 +4,14 @@ Ans.  i learned how to use google colab and github and also i learned to analyze
 ans. https://github.com/aravindH6/yanamalaaravind-icp-KDM-spring-2021/issues/1
 3.screenshot of the code and data analysis tasks?
 ans.  https://github.com/aravindH6/yanamalaaravind-icp-KDM-spring-2021/issues/2
-4.ICP description what was the task you were performing?
-
+4. ICP description what was the task you were performing?
+ans. execution of basic python commands
 5.challenges that you faced?
-
+faced some issues on mount
 6.screenshots that shows the successful execution of each required step of your code?
+ans.  https://github.com/aravindH6/yanamalaaravind-icp-KDM-spring-2021/issues/3
+7.output file link if avaialble?
+https://github.com/aravindH6/yanamalaaravind-icp-KDM-spring-2021/blob/main/Untitled2.ipynb
+https://github.com/aravindH6/yanamalaaravind-icp-KDM-spring-2021/blob/main/Untitled3.ipynb
+https://github.com/aravindH6/yanamalaaravind-icp-KDM-spring-2021/blob/main/Untitled4.ipynb
+8.video link.include the video of all the task that you have performed in the wiki page
