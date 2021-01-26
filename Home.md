@@ -6,6 +6,11 @@ ans. https://github.com/aravindH6/yanamalaaravind-icp-KDM-spring-2021/issues/1
 ans.  https://github.com/aravindH6/yanamalaaravind-icp-KDM-spring-2021/issues/2
 4. ICP description what was the task you were performing?
 ans. execution of basic python commands
+text=dataset.to_string()
+tokenized_text=sent_tokenize(text)
+tokenized_word=word_tokenize(word)
+fdist=FreqDist(tokenized_word)
+fdist.most_common(2)
 5.challenges that you faced?
 faced some issues on mount
 6.screenshots that shows the successful execution of each required step of your code?
