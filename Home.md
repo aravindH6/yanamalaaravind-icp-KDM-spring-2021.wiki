@@ -3,7 +3,7 @@ Ans.  i learned how to use google colab and github and also i learned to analyze
 2.screenshot of the github repository 
 ans. https://github.com/aravindH6/yanamalaaravind-icp-KDM-spring-2021/issues/1
 3.screenshot of the code and data analysis tasks?
-ans.  https://github.com/aravindH6/yanamalaaravind-icp-KDM-spring-2021/issues/2
+ans.  https://github.com/aravindH6/yanamalaaravind-icp-KDM-spring-2021/tree/main/ICP/Documents
 4. ICP description what was the task you were performing?
 ans. execution of basic python commands
 text=dataset.to_string()
@@ -14,10 +14,8 @@ fdist.most_common(2)
 5.challenges that you faced?
 faced some issues on mount
 6.screenshots that shows the successful execution of each required step of your code?
-ans.  https://github.com/aravindH6/yanamalaaravind-icp-KDM-spring-2021/issues/3
+ans.  https://github.com/aravindH6/yanamalaaravind-icp-KDM-spring-2021/tree/main/ICP/Documents
 7.output file link if avaialble?
-https://github.com/aravindH6/yanamalaaravind-icp-KDM-spring-2021/blob/main/Untitled2.ipynb
-https://github.com/aravindH6/yanamalaaravind-icp-KDM-spring-2021/blob/main/Untitled3.ipynb
-https://github.com/aravindH6/yanamalaaravind-icp-KDM-spring-2021/blob/main/Untitled4.ipynb
+https://github.com/aravindH6/yanamalaaravind-icp-KDM-spring-2021/blob/main/ICP/Source%20Code/code.ipynb
 8.video link.include the video of all the task that you have performed in the wiki page
-https://www.youtube.com/watch?v=PjM5-96w3rI&t=148s
+https://youtu.be/pSwTlMPUp24
