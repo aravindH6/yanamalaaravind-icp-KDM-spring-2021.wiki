@@ -8,7 +8,7 @@ yes
 https://github.com/aravindH6/yanamalaaravind-icp-KDM-spring-2021/tree/main/icp%202
 
 4.wiki report link
-https://github.com/aravindH6/yanamalaaravind-icp-KDM-spring-2021/wiki
+https://github.com/aravindH6/yanamalaaravind-icp-KDM-spring-2021/wiki/ICP-2-task
 
 5.video link of your ICP execution ?
 https://youtu.be/5YyDZIcC1Nw
