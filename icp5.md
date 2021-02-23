@@ -41,6 +41,7 @@ https://github.com/aravindH6/yanamalaaravind-icp-KDM-spring-2021/blob/main/ICP%2
 https://github.com/aravindH6/yanamalaaravind-icp-KDM-spring-2021/wiki/icp5
 
 5)Video Link of your ICP execution (YouTube or another video platform)
+https://youtu.be/ljb_OXlfOrU
 
 6)Difficulty Level of the Lesson (Tutorial/ICP/Assignment)
 easy
