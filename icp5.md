@@ -1,5 +1,5 @@
 1)Summarize what you learned in this Lesson
- Information Retrieval, Vector Space Model, Term Frequency, Document Frequency,word2vec,Global vectors for word Represention.
+ I learned briefly about Information Retrieval, Vector Space Model, Term Frequency, Document Frequency,word2vec,Global vectors for word Represention.
 
 2)Did you successfully complete your ICP? 
 yes
