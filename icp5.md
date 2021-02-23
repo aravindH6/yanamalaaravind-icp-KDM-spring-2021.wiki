@@ -7,11 +7,11 @@ DF (Document Frequency) – In the context of term and all the documents in corp
 
 Create 5 separate text files containing text data (blogs,news articles etc)and perform the following Tasks: 
 a).Find out the top10 TF-IDF words for the above input.
+a.)Find out the top10 TF-IDF words for the above input.
 <img src="https://user-images.githubusercontent.com/46681107/108804479-60522200-75c3-11eb-82f7-71697a349319.png" alt="alt text" width="700" height="350">
 
-a.)Find out the top10 TF-IDF words for the above input.
-
 b.Find out the top10 TF-IDF words for the lemmatized input
+<img src="https://user-images.githubusercontent.com/46681107/108804518-824ba480-75c3-11eb-95b1-5c17e670bb69.png" alt="alt text" width="700" height="350">
 
 c.Find out the top10TF-IDF words for the n-gram based input.
 
