@@ -18,6 +18,7 @@ c.Find out the top10TF-IDF words for the n-gram based input.
 
 2.Write a simple spark program to read a dataset and find the W2V similar words (words with higher cosine similarity) for the Top10 TF-IDF Words
 a.Try without NLP
+<img src="https://user-images.githubusercontent.com/46681107/108804620-cccd2100-75c3-11eb-84f7-0997720ee093.png" alt="alt text" width="700" height="350">
 
 b.Try with Lemmatization
 
