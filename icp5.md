@@ -24,6 +24,7 @@ b.Try with Lemmatization
 <img src="https://user-images.githubusercontent.com/46681107/108804676-f5551b00-75c3-11eb-8d37-38e6db0439af.png" alt="alt text" width="700" height="350">
 
 c.Try with NGrams
+<img src="https://user-images.githubusercontent.com/46681107/108804735-16b60700-75c4-11eb-8068-9c5290c56e5e.png" alt="alt text" width="700" height="350">
 
 
 1)Summarize what you learned in this Lesson
