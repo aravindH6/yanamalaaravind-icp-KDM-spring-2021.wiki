@@ -2,7 +2,7 @@
 a)Pick 3 hyperparameters and change their values (you may need to find the allowable values for those hyper parameters). Note once you picked the 3 hyperparameters you need to use them for all the other runs but only need to change the values.
     *first took the 3 hyperparameters and the values are no.of topics =7,passes=15,eta=0.6
 <img src="https://user-images.githubusercontent.com/46681107/109598509-66a24a00-7b3f-11eb-95cf-6a4f2e309a44.png" alt="alt text" width="700" height="350">
-
+<img src="https://user-images.githubusercontent.com/46681107/109598619-a10be700-7b3f-11eb-901e-58124bc5d959.png" alt="alt text" width="700" height="350">
 
 b)Find the coherence score and record it.
 The coherence score is 
