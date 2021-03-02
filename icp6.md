@@ -59,7 +59,7 @@ c)show your pyLDAvis visualization.
 <img src="https://user-images.githubusercontent.com/46681107/109605681-8ccde700-7b4b-11eb-9a4a-ef6e10a38407.png" alt="alt text" width="700" height="350">
 
 *a)I took the 3 hyperparameters and the values are no.of topics =5,passes=20,eta=0.99  and no-below=0.1,no-above=0.7
-<img src="" alt="alt text" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/46681107/109605740-a53e0180-7b4b-11eb-8f81-5280fb063e42.png" alt="alt text" width="700" height="350">
 
 *b)The coherence score is
 <img src="" alt="alt text" width="700" height="350">
