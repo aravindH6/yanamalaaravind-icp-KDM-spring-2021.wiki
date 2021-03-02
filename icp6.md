@@ -11,7 +11,7 @@ The coherence score is
 c)show your pyLDAvis visualization.
 <img src="https://user-images.githubusercontent.com/46681107/109603051-47a7b600-7b47-11eb-8ac0-a5958a73136e.png" alt="alt text" width="700" height="350">
 
- *a)I took the 3 hyperparameters and the values are no.of topics =5,passes=20,eta=0.99 and no_below=1,no-above=0.8<img src="https://user-
+ *a)I took the 3 hyperparameters and the values are no.of topics =5,passes=20,eta=0.99 and no_below=1,no-above=0.8
 <img src="https://user-images.githubusercontent.com/46681107/109603726-3e6b1900-7b48-11eb-8b3f-7399f47443e7.png" alt="alt text" width="700" height="350">
 
 *b)The coherence score is 
@@ -24,6 +24,7 @@ c)show your pyLDAvis visualization.
 <img src="https://user-images.githubusercontent.com/46681107/109603915-a6216400-7b48-11eb-9683-73a81a4e8f6c.png" alt="alt text" width="700" height="350">
 
 *b)The coherence score is
+https://user-images.githubusercontent.com/46681107/109604104-f4366780-7b48-11eb-8426-e74c7b6973d9.png
 
 *c)show your pyLDAvis visualization
 
