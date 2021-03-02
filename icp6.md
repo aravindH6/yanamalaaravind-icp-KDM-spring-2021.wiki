@@ -29,70 +29,71 @@ c)show your pyLDAvis visualization.
 *c)show your pyLDAvis visualization
 <img src="https://user-images.githubusercontent.com/46681107/109604850-37dda100-7b4a-11eb-85f0-208bceee97cd.png" alt="alt text" width="700" height="350">
 
-*a)I took the 3 hyperparameters and the values are no.of topics =5,passes=20,eta=0.99 and no-below=0.4,no-above=0.8
-https://user-images.githubusercontent.com/46681107/109604501-a2daa800-7b49-11eb-9005-cbd4a8f9e449.png
+*a)I took the 3 hyperparameters and the values are no.of topics =5,passes=20,eta=0.99 and no-below=0.4,no-above=1.0
+<img src="https://user-images.githubusercontent.com/46681107/109604943-5d6aaa80-7b4a-11eb-9626-8c24977d064f.png" alt="alt text" width="700" height="350">
+
 
 *b)The coherence score is
-
+<img src="" alt="alt text" width="700" height="350">
 
 *c)show your pyLDAvis visualization
-
+<img src="" alt="alt text" width="700" height="350">
 
 *a)I took the 3 hyperparameters and the values are no.of topics =5,passes=20,eta=0.99  and no-below=0.5,no-above=1.2
-
+<img src="" alt="alt text" width="700" height="350">
 
 *b)The coherence score is
-
+<img src="" alt="alt text" width="700" height="350">
 
 *c)show your pyLDAvis visualization
-
+<img src="" alt="alt text" width="700" height="350">
 
 *a)I took the 3 hyperparameters and the values are no.of topics =5,passes=20,eta=0.99  and no-below=1.0,no-above=0.2
-
+<img src="" alt="alt text" width="700" height="350">
 
 
 *b)The coherence score is
-
+<img src="" alt="alt text" width="700" height="350">
 
 *c)show your pyLDAvis visualization
-
+<img src="" alt="alt text" width="700" height="350">
 
 *a)I took the 3 hyperparameters and the values are no.of topics =5,passes=20,eta=0.99  and no-below=0.1,no-above=0.7
-
+<img src="" alt="alt text" width="700" height="350">
 
 *b)The coherence score is
-
+<img src="" alt="alt text" width="700" height="350">
 
 *c)show your pyLDAvis visualization
-
+<img src="" alt="alt text" width="700" height="350">
 
 *a)I took the 3 hyperparameters and the values are no.of topics =5,passes=20,eta=0.99  and no-below=0.7,no-above=0.5
-
+<img src="" alt="alt text" width="700" height="350">
 
 *b)The coherence score is
-
+<img src="" alt="alt text" width="700" height="350">
 
 *c)show your pyLDAvis visualization
-
+<img src="" alt="alt text" width="700" height="350">
 
 *a)I took the 3 hyperparameters and the values are no.of topics =5,passes=20,eta=0.99  and no-below=2.4,no-above=0.83
-
+<img src="" alt="alt text" width="700" height="350">
 
 *b)The coherence score is
-
+<img src="" alt="alt text" width="700" height="350">
 
 *c)show your pyLDAvis visualization
-
+<img src="" alt="alt text" width="700" height="350">
 
 
 *a)I took the 3 hyperparameters and the values are no.of topics =5,passes=20,eta=0.99  and no-below=1.3,no-above=0.98
-
+<img src="" alt="alt text" width="700" height="350">
  
 *b)The coherence score is
-
+<img src="" alt="alt text" width="700" height="350">
 
 *c)show your pyLDAvis visualization
-
+<img src="" alt="alt text" width="700" height="350">
 
 3)Write down thecoherence scores, the 3 hyperparameters and their values, and compare them with each other and with the base line source code values (coherence score = 0.423).
 no.of topics=5,passes=20,eta=0.62 and no-below=0.3 and no-above=0.9 The coherence score is 0.415 and compare them with each other and with the base line source code values (3,0.984)
