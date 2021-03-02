@@ -83,7 +83,7 @@ c)show your pyLDAvis visualization.
 <img src="https://user-images.githubusercontent.com/46681107/109606239-60ff3100-7b4c-11eb-8dc9-b2d6fa33c4c0.png" alt="alt text" width="700" height="350">
 
 *c)show your pyLDAvis visualization
-<img src="" alt="alt text" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/46681107/109606311-7a07e200-7b4c-11eb-8305-8f2bb4f59ddd.png" alt="alt text" width="700" height="350">
 
 
 *a)I took the 3 hyperparameters and the values are no.of topics =5,passes=20,eta=0.99  and no-below=1.3,no-above=0.98
