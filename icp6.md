@@ -62,7 +62,7 @@ c)show your pyLDAvis visualization.
 <img src="https://user-images.githubusercontent.com/46681107/109605740-a53e0180-7b4b-11eb-8f81-5280fb063e42.png" alt="alt text" width="700" height="350">
 
 *b)The coherence score is
-<img src="" alt="alt text" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/46681107/109605833-c868b100-7b4b-11eb-9795-c79c10a22add.png" alt="alt text" width="700" height="350">
 
 *c)show your pyLDAvis visualization
 <img src="" alt="alt text" width="700" height="350">
