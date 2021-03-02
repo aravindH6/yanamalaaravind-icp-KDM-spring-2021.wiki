@@ -1,8 +1,8 @@
 1)Run the source code multiple times (7 to 10times minimum) and in each of these runs do the following:
 a)Pick 3 hyperparameters and change their values (you may need to find the allowable values for those hyper parameters). Note once you picked the 3 hyperparameters you need to use them for all the other runs but only need to change the values.
     *first took the 3 hyperparameters and the values are no.of topics =7,passes=15,eta=0.6
-<img src="https://user-images.githubusercontent.com/77987081/109585645-e1606a80-7b29-11eb-8892-a6299eb83435.png" alt="alt text" width="700" height="350">
-<img src="https://user-images.githubusercontent.com/77987081/109589121-e1636900-7b2f-11eb-9e92-d0aa17e2c841.png" alt="alt text" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/46681107/109598509-66a24a00-7b3f-11eb-95cf-6a4f2e309a44.png" alt="alt text" width="700" height="350">
+
 
 b)Find the coherence score and record it.
 The coherence score is 
