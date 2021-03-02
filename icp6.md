@@ -6,7 +6,7 @@ a)Pick 3 hyperparameters and change their values (you may need to find the allow
 
 b)Find the coherence score and record it.
 The coherence score is 
-<img src="https://user-images.githubusercontent.com/77987081/109592466-508f8c00-7b35-11eb-86f5-538ab9b8ecb4.png" alt="alt text" width="700" height="350">
+https://user-images.githubusercontent.com/46681107/109598705-cc8ed180-7b3f-11eb-90a4-e790684df30a.png
 
 c)show your pyLDAvis visualization.
 <img src="https://user-images.githubusercontent.com/77987081/109592762-ceec2e00-7b35-11eb-9ad9-580e0db1faba.png" alt="alt text" width="700" height="350">
