@@ -21,7 +21,7 @@ https://user-images.githubusercontent.com/46681107/109603407-be44b380-7b47-11eb-
 https://user-images.githubusercontent.com/46681107/109603485-de747280-7b47-11eb-824c-5df63cd34d0b.png
 
 *a)I took the 3 hyperparameters and the values are no.of topics =5,passes=20,eta=0.99 and no_below=0.3,no-above=0.9
-
+https://user-images.githubusercontent.com/46681107/109603566-fd730480-7b47-11eb-8ef5-17d7b710cdd7.png
 
 *b)The coherence score is
 
