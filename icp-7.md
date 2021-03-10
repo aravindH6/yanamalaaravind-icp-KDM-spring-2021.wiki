@@ -17,3 +17,5 @@ https://user-images.githubusercontent.com/46681107/110563478-fed89a00-8110-11eb-
 Visualization of Ontology in WebVOWL:
 And having property of Gender.
 https://user-images.githubusercontent.com/46681107/110563903-9c33ce00-8111-11eb-9927-a07c1dcf0d0c.png
+video link:
+https://youtu.be/zRclohlth5Q
