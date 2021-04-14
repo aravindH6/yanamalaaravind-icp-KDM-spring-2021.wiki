@@ -62,7 +62,8 @@ Dropout ratio of 0.8 resulted in good accuracy and there is no much difference i
 <img src="https://user-images.githubusercontent.com/46681107/114657338-7754ec80-9cb5-11eb-8ea3-9dc262cb9700.png" alt="alttext" width="700" height="350">
 <img src="https://user-images.githubusercontent.com/46681107/114657342-7ae87380-9cb5-11eb-9a49-5c7e9a9b30ea.png" alt="alttext" width="700" height="350">
 
-
+### e.Change the batch size and report the difference in model performance if any. 
+Increasing the batch size results in good accuracy
 
 
 
