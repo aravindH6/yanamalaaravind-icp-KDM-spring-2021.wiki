@@ -32,3 +32,7 @@ the ratio train 80% and test 20%. Also, the model is fitting more closely to dat
 <img src="https://user-images.githubusercontent.com/46681107/114650477-ee838400-9ca7-11eb-9bed-b46b82442db9.png" alt="alttext" width="700" height="350">
 
 <img src="https://user-images.githubusercontent.com/46681107/114650670-4326ff00-9ca8-11eb-8b92-9439522a02b8.png" alt="alttext" width="700" height="350">
+
+# c.Change the dropout ratio in the model and compare results with the original configuration (drop out =0.5). Explain any observed changes.
+
+Dropout ratio of 0.8 resulted in good accuracy and there is no much difference in accuracy if we decrease the dropout ratio to 0.2
