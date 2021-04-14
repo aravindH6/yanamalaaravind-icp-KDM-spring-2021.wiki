@@ -64,6 +64,18 @@ Dropout ratio of 0.8 resulted in good accuracy and there is no much difference i
 
 ### e.Change the batch size and report the difference in model performance if any. 
 Increasing the batch size results in good accuracy
+<img src="https://user-images.githubusercontent.com/46681107/114659899-019f4f80-9cba-11eb-83ef-c72bc2175e9a.png" alt="alttext" width="700" height="350">
+
+<img src="https://user-images.githubusercontent.com/46681107/114659925-0bc14e00-9cba-11eb-9fdb-1c9b7374fead.png" alt="alttext" width="700" height="350">
+### f.Report all the changes into a tabular form for easy comparison.
+hyperparameter: input values ,accuracy
+train/test ratio:80/30,0.931,
+no.of layers:additions of a layers:0.9344,removing a layer:0.935
+dropout ratio: 0.8-0.93,0.2-0.93
+sampling of negative and network tweets:5000-0.88,10000-0.949
+batch size:1024-0.94,128-0.9464
+
+
 
 
 
