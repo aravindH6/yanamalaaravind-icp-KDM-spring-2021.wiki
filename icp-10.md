@@ -8,7 +8,7 @@ Running the source code
 
 
 ## Task2
-## a.change the train/test ratio and compare your findings with the original train/test split (70/30). Explain why you are observing these changes (if any).
+# a.change the train/test ratio and compare your findings with the original train/test split (70/30). Explain why you are observing these changes (if any).
 
 Changing the ratio and analyzing the results
 
