@@ -6,7 +6,7 @@ Sentiment analysis is a natural language processing technique used to determine 
 
 Running the source code
 
-<img src="https://user-images.githubusercontent.com/46681107/114641337-93499580-9c97-11eb-8b0a-18e1ef9dc60c.png" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/46681107/114641337-93499580-9c97-11eb-8b0a-18e1ef9dc60c.png" alt="alttext" width="700" height="350">
 <img src="https://user-images.githubusercontent.com/46681107/114641063-fa1a7f00-9c96-11eb-8143-f2d0a77b73b2.png" alt="alttext" width"700" height="350">
 
 
