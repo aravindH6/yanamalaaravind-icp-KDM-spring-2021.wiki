@@ -50,4 +50,9 @@ Dropout ratio of 0.8 resulted in good accuracy and there is no much difference i
 <img src="https://user-images.githubusercontent.com/46681107/114651732-1f64b880-9caa-11eb-90e1-9ba003157388.png" alt="alttext" width="700" height="350">
 
 
-### d.Reduce the sampling of negative and neutral tweets and train the model again and compare it performance with original model. *
+### d.Reduce the sampling of negative and neutral tweets and train the model again and compare it performance with original model. 
+
+<img src="https://user-images.githubusercontent.com/46681107/114656837-69529c00-9cb4-11eb-8376-5fca3022801f.png" alt="alttext" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/46681107/114656850-6e175000-9cb4-11eb-9aef-531345e1a788.png" alt="alttext" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/46681107/114656859-73749a80-9cb4-11eb-935d-d995885d5855.png" alt="alttext" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/46681107/114656872-77a0b800-9cb4-11eb-9055-f2a533ad8e83.png" alt="alttext" width="700" height="350">
