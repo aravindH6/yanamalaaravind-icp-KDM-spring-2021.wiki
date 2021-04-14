@@ -49,3 +49,6 @@ Dropout ratio of 0.8 resulted in good accuracy and there is no much difference i
 
 <img src=" https://user-images.githubusercontent.com/46681107/114651732-1f64b880-9caa-11eb-90e1-9ba003157388.png" alt="alttext" width="700" height="350">
 
+# c.Change the dropout ratio in the model and compare results with the original configuration (drop out =0.5). Explain any observed changes.
+
+Dropout ratio of 0.8 resulted in good accuracy and there is no much difference in accuracy if we decrease the dropout ratio to 0.2
