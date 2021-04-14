@@ -39,3 +39,5 @@ If we add more layers then the accuracy is very less comparatively
 # c.Change the dropout ratio in the model and compare results with the original configuration (drop out =0.5). Explain any observed changes.
 
 Dropout ratio of 0.8 resulted in good accuracy and there is no much difference in accuracy if we decrease the dropout ratio to 0.2
+
+<img src="https://user-images.githubusercontent.com/46681107/114651545-cbf26a80-9ca9-11eb-9b29-08ed12f15497.png" alt="alttext" width="700" height="350">
