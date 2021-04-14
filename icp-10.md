@@ -67,6 +67,8 @@ Increasing the batch size results in good accuracy
 <img src="https://user-images.githubusercontent.com/46681107/114659899-019f4f80-9cba-11eb-83ef-c72bc2175e9a.png" alt="alttext" width="700" height="350">
 
 <img src="https://user-images.githubusercontent.com/46681107/114659925-0bc14e00-9cba-11eb-9fdb-1c9b7374fead.png" alt="alttext" width="700" height="350">
+
+
 ### f.Report all the changes into a tabular form for easy comparison.
 hyperparameter: input values ,accuracy
 
