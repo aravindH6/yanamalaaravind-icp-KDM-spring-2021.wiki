@@ -8,7 +8,7 @@ Running the source code
 
 
 ## Task2
-# a.change the train/test ratio and compare your findings with the original train/test split (70/30). Explain why you are observing these changes (if any).
+### a.change the train/test ratio and compare your findings with the original train/test split (70/30). Explain why you are observing these changes (if any).
 
 Changing the ratio and analyzing the results
 
@@ -21,7 +21,7 @@ the ratio train 80% and test 20%. Also, the model is fitting more closely to dat
 
 <img src="https://user-images.githubusercontent.com/46681107/114641742-487c4d80-9c98-11eb-9c91-fa611e598d87.png" alt="alttext" width="700" height="350">
 
-## b.Change the number of layers in the model by adding a layer and dropping a layer (you need to do both) and compare the results with original settings.
+###  b.Change the number of layers in the model by adding a layer and dropping a layer (you need to do both) and compare the results with original settings.
 
 If we add more layers then the accuracy is very less comparatively
 <img src="https://user-images.githubusercontent.com/46681107/114641861-75c8fb80-9c98-11eb-8073-c1ab80f24d59.png" alt="alttext" width="700" height="350">
@@ -36,7 +36,7 @@ If we add more layers then the accuracy is very less comparatively
 
 <img src="https://user-images.githubusercontent.com/46681107/114650670-4326ff00-9ca8-11eb-8b92-9439522a02b8.png" alt="alttext" width="700" height="350">
 
-# c.Change the dropout ratio in the model and compare results with the original configuration (drop out =0.5). Explain any observed changes.
+### c.Change the dropout ratio in the model and compare results with the original configuration (drop out =0.5). Explain any observed changes.
 
 Dropout ratio of 0.8 resulted in good accuracy and there is no much difference in accuracy if we decrease the dropout ratio to 0.2
 
@@ -49,14 +49,5 @@ Dropout ratio of 0.8 resulted in good accuracy and there is no much difference i
 
 <img src="https://user-images.githubusercontent.com/46681107/114651732-1f64b880-9caa-11eb-90e1-9ba003157388.png" alt="alttext" width="700" height="350">
 
-# c.Change the dropout ratio in the model and compare results with the original configuration (drop out =0.5). Explain any observed changes.
-
-Dropout ratio of 0.8 resulted in good accuracy and there is no much difference in accuracy if we decrease the dropout ratio to 0.2
-
-<img src="https://user-images.githubusercontent.com/46681107/114652703-0a892480-9cac-11eb-9c93-8b0661a7402b.png" alt="alttext" width="700" height="350">
-
-<img src="https://user-images.githubusercontent.com/46681107/114652713-0f4dd880-9cac-11eb-90ab-25d88a354e1d.png" alt="alttext" width="700" height="350">
-
-<img src="https://user-images.githubusercontent.com/46681107/114652722-14128c80-9cac-11eb-9297-b5d0da573c95.png" alt="alttext" width="700" height="350">
 
 ### d.Reduce the sampling of negative and neutral tweets and train the model again and compare it performance with original model. *
