@@ -44,11 +44,18 @@ Dropout ratio of 0.8 resulted in good accuracy and there is no much difference i
 
 <img src="https://user-images.githubusercontent.com/46681107/114651705-15db5080-9caa-11eb-8f8c-77a40ee3b7d5.png" alt="alttext" width="700" height="350">
 
-<img src=" https://user-images.githubusercontent.com/46681107/114651722-1a076e00-9caa-11eb-930d-595b5fb4ba32.png" alt="alttext" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/46681107/114651722-1a076e00-9caa-11eb-930d-595b5fb4ba32.png" alt="alttext" width="700" height="350">
 
 
-<img src=" https://user-images.githubusercontent.com/46681107/114651732-1f64b880-9caa-11eb-90e1-9ba003157388.png" alt="alttext" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/46681107/114651732-1f64b880-9caa-11eb-90e1-9ba003157388.png" alt="alttext" width="700" height="350">
 
 # c.Change the dropout ratio in the model and compare results with the original configuration (drop out =0.5). Explain any observed changes.
 
 Dropout ratio of 0.8 resulted in good accuracy and there is no much difference in accuracy if we decrease the dropout ratio to 0.2
+
+<img src="https://user-images.githubusercontent.com/46681107/114652703-0a892480-9cac-11eb-9c93-8b0661a7402b.png" alt="alttext" width="700" height="350">
+
+<img src="https://user-images.githubusercontent.com/46681107/114652713-0f4dd880-9cac-11eb-90ab-25d88a354e1d.png" alt="alttext" width="700" height="350">
+
+<img src="https://user-images.githubusercontent.com/46681107/114652722-14128c80-9cac-11eb-9297-b5d0da573c95.png" alt="alttext" width="700" height="350">
+
