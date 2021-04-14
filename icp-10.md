@@ -56,3 +56,16 @@ Dropout ratio of 0.8 resulted in good accuracy and there is no much difference i
 <img src="https://user-images.githubusercontent.com/46681107/114656850-6e175000-9cb4-11eb-9aef-531345e1a788.png" alt="alttext" width="700" height="350">
 <img src="https://user-images.githubusercontent.com/46681107/114656859-73749a80-9cb4-11eb-935d-d995885d5855.png" alt="alttext" width="700" height="350">
 <img src="https://user-images.githubusercontent.com/46681107/114656872-77a0b800-9cb4-11eb-9055-f2a533ad8e83.png" alt="alttext" width="700" height="350">
+ 
+<img src="https://user-images.githubusercontent.com/46681107/114657322-6efcb180-9cb5-11eb-8079-a82a5d1b4809.png" alt="alttext" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/46681107/114657329-7328cf00-9cb5-11eb-8964-47e156f5cd82.png" alt="alttext" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/46681107/114657338-7754ec80-9cb5-11eb-8ea3-9dc262cb9700.png" alt="alttext" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/46681107/114657342-7ae87380-9cb5-11eb-9a49-5c7e9a9b30ea.png" alt="alttext" width="700" height="350">
+
+
+
+
+
+ 
+
+ 
