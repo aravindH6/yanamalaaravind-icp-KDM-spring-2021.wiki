@@ -34,3 +34,25 @@ Changed Parameters according to the model
 reducing our input from 3072-> 1024-> 784 -> 512 -> 256 -> 128 -> 64 (encoder path), then expand it back up 64 -> 128 -> 256 -> 512 -> 784(decoder path).
 <img src="https://user-images.githubusercontent.com/46681107/115316602-42c2b400-a13f-11eb-95e8-cfe31c8f1d68.png" alt="alttext" width="700" height="350">
 # ADAM optimizer
+
+<img src="https://user-images.githubusercontent.com/46681107/115316805-b2d13a00-a13f-11eb-8083-b71ae2ae23f3.png" alt="alttext" width="700" height="350">
+
+<img src="https://user-images.githubusercontent.com/46681107/115316838-cd0b1800-a13f-11eb-913e-f48b138e3e5b.png" alt="alttext" width="700" height="350">
+
+# We’ll be using the simpler Sequential model since our CNN will be a linear stack of layers.
+
+Changed accordingly num_filters = 12 filter_size = 5 pool_size = 2
+
+<img src="https://user-images.githubusercontent.com/46681107/115316952-080d4b80-a140-11eb-9e26-1a6caf935105.png" alt="alttext" width="700" height="350">
+
+<img src="https://user-images.githubusercontent.com/46681107/115317033-32f79f80-a140-11eb-9d02-0dacc34c003e.png" alt="alttext" width="700" height="350">
+
+<img src="https://user-images.githubusercontent.com/46681107/115317094-4f93d780-a140-11eb-89af-dfb0d12409e7.png" alt="alttext" width="700" height="350">
+
+# Model Predictions:
+<img src="https://user-images.githubusercontent.com/46681107/115317165-7ce08580-a140-11eb-81d8-599d818661cf.png" alt="alttext" width="700" height="350">
+
+<img src="https://user-images.githubusercontent.com/46681107/115317214-98e42700-a140-11eb-8ace-3f9286bf035c.png" alt="alttext" width="700" height="350">
+
+# Challenges faced:
+If we are Predicting 20 Images, Corresponding labels are not matching with the prediction labeling.
