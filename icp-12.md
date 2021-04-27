@@ -9,11 +9,11 @@ LSTMs are a complex area of deep learning. It can be hard to get your hands arou
 For this ICP we used text data to train the model for text generation, however, RNN (including LSTM) are well known for time series data.
 # IMPLEMENTATION: 
 
-Here I imported all required libraries.
+### Here I imported all required libraries.
 
 <img src="https://user-images.githubusercontent.com/46681107/116165617-db1de300-a6c1-11eb-8933-b8befab4a42d.png" alt="alttext" width="700" height="350">
 
-I took look-back=7 and batch-size=32 for to predict the best model.
+### I took look-back=7 and batch-size=32 for to predict the best model.
 
 <img src="https://user-images.githubusercontent.com/46681107/116165677-f983de80-a6c1-11eb-8ccf-5cb1306b0b09.png" alt="alttext" width="700" height="350">
 
@@ -25,15 +25,15 @@ Dataset consists of the following files:
 
 prices.csv: raw, as-is daily prices. Most of data spans from 2010 to the end 2016, for companies new on stock market date range is shorter. There have been approx. 140 stock splits in that time, this set doesn't account for that. prices-split-adjusted.csv: same as prices, but there have been added adjustments for splits. securities.csv: general description of each company with division on sectors fundamentals.csv: metrics extracted from annual SEC 10K fillings (2012-2016), should be enough to derive most of popular fundamental indicators.
 
-I took Apple dataset.Some of the few companies data in stoke market shows i.e volume weather it is low or high. 
+### I took Apple dataset.Some of the few companies data in stoke market shows i.e volume weather it is low or high. 
 
 <img src="https://user-images.githubusercontent.com/46681107/116165730-19b39d80-a6c2-11eb-98aa-995e52dc84af.png" alt="alttext" width="700" height="350">
 
-I took only Apple model which is represented with AAPL.
+### I took only Apple model which is represented with AAPL.
 
 <img src="https://user-images.githubusercontent.com/46681107/116166122-e9b8ca00-a6c2-11eb-87bd-90d5bb22b84f.png" alt="alttext" width="700" height="350">
 
-I took stoke price of the Apple. I divided the dataset for training and testing. 60% for training and 40% for testing . After splitting the data no.of training samples are 1180 and testing samples are 582.
+### I took stoke price of the Apple. I divided the dataset for training and testing. 60% for training and 40% for testing . After splitting the data no.of training samples are 1180 and testing samples are 582.
 
 ## parameters to be set to suit the prediction model
 
@@ -43,7 +43,7 @@ I took stoke price of the Apple. I divided the dataset for training and testing.
 
 <img src="https://user-images.githubusercontent.com/46681107/116165952-8c247d80-a6c2-11eb-926f-9994d064c3d9.png" alt="alttext" width="700" height="350">
 
-In the graph blue line represented the train predict graph and red,green graph represent the test predict graph  between the apple stoke prices.
+### In the graph blue line represented the train predict graph and red,green graph represent the test predict graph  between the apple stoke prices.
 
 <img src="https://user-images.githubusercontent.com/46681107/116165984-a0687a80-a6c2-11eb-91b6-12fb853d0473.png" alt="alttext" width="700" height="350">
 
