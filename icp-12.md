@@ -47,13 +47,13 @@ In the graph blue line represented the train predict graph and red,green graph r
 
 <img src="https://user-images.githubusercontent.com/46681107/116165984-a0687a80-a6c2-11eb-91b6-12fb853d0473.png" alt="alttext" width="700" height="350">
 
-## LSTM is that using the previous data to predict the future, plots the test data and predicted data as the same time, and we can find that the actual predicted result is that the predicted result is very similar to the several data. Using LSTM just repeat the trending of several data before.
+# LSTM is that using the previous data to predict the future, plots the test data and predicted data as the same time, and we can find that the actual predicted result is that the predicted result is very similar to the several data. Using LSTM just repeat the trending of several data before.
 
 ## In summary, using LSTM have a very good result
 
 ## GitHub Repository:
 
-
+https://github.com/aravindH6/yanamalaaravind-icp-KDM-spring-2021/tree/main/icp%2012
 
 ## Video URL:
 
