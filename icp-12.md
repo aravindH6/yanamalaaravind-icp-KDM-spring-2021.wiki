@@ -8,9 +8,9 @@ LSTMs are a complex area of deep learning. It can be hard to get your hands arou
 
 For this ICP we used text data to train the model for text generation, however, RNN (including LSTM) are well known for time series data.
 # IMPLEMENTATION: 
-<img src="https://user-images.githubusercontent.com/77987081/116155985-832ab080-a6b0-11eb-929a-838f09bbeada.png" alt="alttext" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/46681107/116165617-db1de300-a6c1-11eb-8933-b8befab4a42d.png" alt="alttext" width="700" height="350">
 
-<img src="https://user-images.githubusercontent.com/77987081/116155889-5e363d80-a6b0-11eb-8f37-4da2f705fc25.png" alt="alttext" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/46681107/116165677-f983de80-a6c1-11eb-8ccf-5cb1306b0b09.png" alt="alttext" width="700" height="350">
 
 
 # Dataset:
@@ -20,17 +20,19 @@ Dataset consists of the following files:
 
 prices.csv: raw, as-is daily prices. Most of data spans from 2010 to the end 2016, for companies new on stock market date range is shorter. There have been approx. 140 stock splits in that time, this set doesn't account for that. prices-split-adjusted.csv: same as prices, but there have been added adjustments for splits. securities.csv: general description of each company with division on sectors fundamentals.csv: metrics extracted from annual SEC 10K fillings (2012-2016), should be enough to derive most of popular fundamental indicators.
 
-<img src="https://user-images.githubusercontent.com/77987081/116156172-c1c06b00-a6b0-11eb-9583-473e98697c46.png" alt="alttext" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/46681107/116165730-19b39d80-a6c2-11eb-98aa-995e52dc84af.png" alt="alttext" width="700" height="350">
 
-<img src="https://user-images.githubusercontent.com/77987081/116156342-f6342700-a6b0-11eb-8adc-658a24b9d36f.png" alt="alttext" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/46681107/116165730-19b39d80-a6c2-11eb-98aa-995e52dc84af.png" alt="alttext" width="700" height="350">
 
 ## parameters to be set to suit the prediction model
 
-<img src="https://user-images.githubusercontent.com/77987081/116156521-372c3b80-a6b1-11eb-8bce-f45e9a7f2f51.png" alt="alttext" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/46681107/116165836-57182b00-a6c2-11eb-9a87-6b8d0140070c.png" alt="alttext" width="700" height="350">
 
-<img src="https://user-images.githubusercontent.com/77987081/116156628-5aef8180-a6b1-11eb-9d3b-f6fb6f07cf1e.png" alt="alttext" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/46681107/116165903-71520900-a6c2-11eb-9386-a7a2ff0e8551.png" alt="alttext" width="700" height="350">
 
-<img src="https://user-images.githubusercontent.com/77987081/116156742-7ce90400-a6b1-11eb-883f-8fef68ab56c0.png" alt="alttext" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/46681107/116165952-8c247d80-a6c2-11eb-926f-9994d064c3d9.png" alt="alttext" width="700" height="350">
+
+<img src="https://user-images.githubusercontent.com/46681107/116165984-a0687a80-a6c2-11eb-91b6-12fb853d0473.png" alt="alttext" width="700" height="350">
 
 ## LSTM is that using the previous data to predict the future, plots the test data and predicted data as the same time, and we can find that the actual predicted result is that the predicted result is very similar to the several data. Using LSTM just repeat the trending of several data before.
 
@@ -38,7 +40,7 @@ prices.csv: raw, as-is daily prices. Most of data spans from 2010 to the end 201
 
 ## GitHub Repository:
 
-https://github.com/yanamalaanusha/anusha-icp1-spring-2021/tree/main/ICP%2012
+
 
 ## Video URL:
 
