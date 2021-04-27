@@ -22,7 +22,7 @@ prices.csv: raw, as-is daily prices. Most of data spans from 2010 to the end 201
 
 <img src="https://user-images.githubusercontent.com/46681107/116165730-19b39d80-a6c2-11eb-98aa-995e52dc84af.png" alt="alttext" width="700" height="350">
 
-<img src="https://user-images.githubusercontent.com/46681107/116165730-19b39d80-a6c2-11eb-98aa-995e52dc84af.png" alt="alttext" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/46681107/116166122-e9b8ca00-a6c2-11eb-87bd-90d5bb22b84f.png" alt="alttext" width="700" height="350">
 
 ## parameters to be set to suit the prediction model
 
